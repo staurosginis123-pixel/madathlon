@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAD ATH — Street Bar | Cocktail Stations · Αθήνα</title>
+  <meta name="description" content="MAD ATH Street Bar — Πλατεία Υμηττού 1, Αθήνα. Cocktail Stations. All aboard, choose your ride. Est. 2025." />
+
+  <!-- Fonts: Anton (display γκράφιτι vibe), Space Grotesk (body), Space Mono (πίνακας/μετρό) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== ΥΦΗ / ATMOSPHERE ====== -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="map-bg" aria-hidden="true"></div>
+
+  <!-- ====== TICKER (πίνακας αναχωρήσεων μετρό) ====== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>ALL ABOARD</span><span class="dot">●</span>
+      <span>CHOOSE YOUR RIDE</span><span class="dot">●</span>
+      <span><b class="mad">MAD</b> <b class="ath">ATH</b> STREET BAR</span><span class="dot">●</span>
+      <span>ΑΝΟΙΧΤΑ 18:00–03:00</span><span class="dot">●</span>
+      <span>EST. 2025</span><span class="dot">●</span>
+      <span>ΠΛΑΤΕΙΑ ΥΜΗΤΤΟΥ 1</span><span class="dot">●</span>
+      <span>NO CAP</span><span class="dot">●</span>
+      <!-- διπλό για ατέρμονο loop -->
+      <span>ALL ABOARD</span><span class="dot">●</span>
+      <span>CHOOSE YOUR RIDE</span><span class="dot">●</span>
+      <span><b class="mad">MAD</b> <b class="ath">ATH</b> STREET BAR</span><span class="dot">●</span>
+      <span>ΑΝΟΙΧΤΑ 18:00–03:00</span><span class="dot">●</span>
+      <span>EST. 2025</span><span class="dot">●</span>
+      <span>ΠΛΑΤΕΙΑ ΥΜΗΤΤΟΥ 1</span><span class="dot">●</span>
+      <span>NO CAP</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- ====== NAV ====== -->
+  <header class="nav" id="top">
+    <a href="#top" class="nav__brand">
+      <span class="mad">MAD</span><span class="ath">ATH</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Κύρια πλοήγηση">
+      <a href="#about">Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+      <a href="tel:2110081313" class="nav__call">📞 Κάλεσε</a>
+    </nav>
+
+    <button class="nav__burger" id="burger" aria-label="Μενού" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+
+    <h1 class="hero__name"><span class="c-p">MAD</span><span class="c-y">ATH</span><span class="c-p">LON</span><span class="hero__name-sub ath">STREET BAR</span></h1>
+
+    <div class="hero__inner">
+      <p class="hero__eyebrow"><span class="blink">●</span> NOW BOARDING · ΑΘΗΝΑ</p>
+      <p class="hero__tag">All aboard. Choose your ride.</p>
+
+      <div class="hero__meta">
+        <span>EST. 2025</span>
+        <span class="sep">/</span>
+        <span>ΠΛΑΤΕΙΑ ΥΜΗΤΤΟΥ 1</span>
+        <span class="sep">/</span>
+        <span>ATHENS</span>
+      </div>
+
+      <div class="hero__cta">
+        <a href="#menu" class="btn btn--solid">Δες τα Cocktails</a>
+        <a href="#visit" class="btn btn--ghost">Πού είμαστε</a>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Κάνε scroll">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ====== STORY / MANIFESTO ====== -->
+  <section class="about reveal" id="about">
+    <p class="label">// THE STORY</p>
+    <h2 class="about__head">
+      <span class="c-p">MAD</span><span class="c-y">ATH</span><span class="c-p">LON</span>
+    </h2>
+    <p class="about__text">
+      Yo, it's not just a mar<span class="c-y">ath</span>on, it's a <span class="c-p">MAD</span> one.
+      Born in Athens, the OG city where the whole mar<span class="c-y">ath</span>on thing started,
+      this ain't your average 42K jog. This is the streets talking, the heat hitting different,
+      the hills testing you like they got something to prove. <span class="c-p">MAD</span>. <span class="c-y">ATH</span>.
+      Say it loud. You're not just running a race — you're running history, and history don't
+      slow down for nobody. You either keep up or get left behind.
+      That's the <span class="c-p">MAD</span><span class="c-y">ATH</span>LON. No cap.
+    </p>
+  </section>
+
+  <!-- ====== MENU / COCKTAIL STATIONS ====== -->
+  <section class="menu reveal" id="menu">
+    <div class="menu__header">
+      <p class="label">// THE LINE</p>
+      <h2 class="menu__title"><span class="mad">COCKTAIL</span> <span class="ath">STATIONS</span></h2>
+      <p class="menu__note">Κάθε κοκτέιλ μία στάση. <b class="mad">ALL ABOARD</b> — διάλεξε τη διαδρομή σου.</p>
+    </div>
+
+    <div class="menu__grid">
+      <!-- Φωτογραφία δίπλα στο μενού -->
+      <aside class="menu__photo">
+        <img src="images/IMG_2182.jpeg" alt="MAD ATH — Cocktail Menu" />
+      </aside>
+
+      <!-- Η γραμμή του μετρό με τις στάσεις/κοκτέιλ -->
+      <div class="line" id="line">
+        <span class="line__rail" aria-hidden="true"></span>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Peach Spritz <span class="price">8€</span></h3>
+            <p>Aperol · Martini Prosecco · Peach</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Cherry Blossom <span class="price">8€</span></h3>
+            <p>Below 42 · Cherry · Martini Prosecco · Lime · Cherry Heering</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Heart Gold <span class="price">8€</span></h3>
+            <p>St-Germain · Benedictine · Martini Prosecco · Lime · Homemade Basil Syrup</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Kar-Puzzy <span class="price">8€</span></h3>
+            <p>Below 42 · Homemade Watermelon Syrup · Lime · Ginger Beer</p>
+            <p class="rec">Barman recommends Cazadores Blanco · Patron Blanco <b>+2€</b></p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Cien Fleurs <span class="price">8€</span></h3>
+            <p>Bacardi Blanca · Lychee · Lime · Green Apple · Homemade Basil Syrup</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Purple Haze <span class="price">8€</span></h3>
+            <p>Bacardi Blanca · Lavender · Lime · Citrus Liqueur</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Beez Juice <span class="price">8€</span></h3>
+            <p>Bacardi Negra · Homemade Pineapple &amp; Honey Syrup · Caramel · Lime</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Suko <span class="price">8€</span></h3>
+            <p>Below 42 · Passion Fruit · Cranberry · Lime</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Pink Panther <span class="price">8€</span></h3>
+            <p>Bombay Sapphire · Strawberry · Grapefruit Cordial · Lime</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Leaf Green <span class="price">8€</span></h3>
+            <p>Bombay Sapphire · Cucumber · Homemade Basil Syrup · Lime</p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Mango Margarita <span class="price">8€</span></h3>
+            <p>Cazadores Blanco · Mango · Triple Sec · Agave · Lime</p>
+            <p class="rec">Barman recommends Patron Blanco <b>+2€</b></p>
+          </div>
+        </article>
+
+        <article class="stop">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Mad Elixir <span class="price">8€</span></h3>
+            <p>Cazadores Blanco · Creme de Cassis · Lime · Ginger Beer</p>
+            <p class="rec">Barman recommends Patron Blanco <b>+2€</b></p>
+          </div>
+        </article>
+
+        <article class="stop stop--last">
+          <span class="stop__node" aria-hidden="true"></span>
+          <div class="stop__body">
+            <h3>Snowfall <span class="price">8€</span></h3>
+            <p>Dewars White · Coconut · Hazelnut · Cinnamon · Lime</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== GALLERY ====== -->
+  <section class="gallery reveal" id="gallery">
+    <div class="gallery__header">
+      <p class="label">// THE SCENE</p>
+      <h2 class="gallery__title"><span class="mad">GAL</span><span class="ath">LERY</span></h2>
+      <p class="gallery__note">Πάτα μια φωτό για να την ανοίξεις σε πλήρη οθόνη.</p>
+    </div>
+
+    <div class="gallery__grid" id="galleryGrid">
+      <button class="thumb" data-i="0"><img src="images/IMG_2016.jpeg" alt="MAD ATH Street Bar — βραδιά" loading="lazy" /></button>
+      <button class="thumb" data-i="1"><img src="images/IMG_1090.jpeg" alt="MAD ATH — φωτεινή πινακίδα" loading="lazy" /></button>
+      <button class="thumb" data-i="2"><img src="images/IMG_1088.jpeg" alt="MAD ATH — bartender" loading="lazy" /></button>
+      <button class="thumb" data-i="3"><img src="images/IMG_1574.jpeg" alt="MAD ATH — η ομάδα του bar" loading="lazy" /></button>
+      <button class="thumb" data-i="4"><img src="images/IMG_1577.jpeg" alt="MAD ATH — φτιάχνοντας cocktail" loading="lazy" /></button>
+      <button class="thumb" data-i="5"><img src="images/IMG_2107.jpeg" alt="MAD ATH Street Bar — έξω" loading="lazy" /></button>
+      <button class="thumb" data-i="6"><img src="images/IMG_1105.jpeg" alt="MAD ATH — εσωτερικό με γκράφιτι" loading="lazy" /></button>
+      <button class="thumb" data-i="7"><img src="images/IMG_1277.jpeg" alt="MAD ATH — DJ set" loading="lazy" /></button>
+      <button class="thumb" data-i="8"><img src="images/IMG_1284.jpeg" alt="MAD ATH — κόσμος μέσα στο bar" loading="lazy" /></button>
+      <button class="thumb" data-i="9"><img src="images/IMG_1099.jpeg" alt="MAD ATH — cocktails στον πάγκο" loading="lazy" /></button>
+      <button class="thumb" data-i="10"><img src="images/IMG_1301.jpeg" alt="MAD ATH — έξω από το μαγαζί" loading="lazy" /></button>
+      <button class="thumb" data-i="11"><img src="images/IMG_2021.jpeg" alt="MAD ATH Street Bar — βιτρίνα" loading="lazy" /></button>
+      <button class="thumb" data-i="12"><img src="images/IMG_1096.jpeg" alt="MAD ATH — δίσκοι &amp; spray decor" loading="lazy" /></button>
+      <button class="thumb" data-i="13"><img src="images/IMG_2020.jpeg" alt="MAD ATH Street Bar — πινακίδα" loading="lazy" /></button>
+      <button class="thumb" data-i="14"><img src="images/IMG_2183.jpeg" alt="MADATHLON — story" loading="lazy" /></button>
+    </div>
+  </section>
+
+  <!-- ====== VISIT / CONTACT ====== -->
+  <section class="visit reveal" id="visit">
+    <div class="visit__header">
+      <p class="label">// FIND US</p>
+      <h2 class="visit__title"><span class="mad">NEXT</span> <span class="ath">STOP</span></h2>
+    </div>
+
+    <div class="visit__grid">
+      <a class="card card--map" href="https://www.google.com/maps/search/?api=1&query=MAD%20ATH%20Street%20Bar%20Plateia%20Ymittou%201%2017237%20Athens" target="_blank" rel="noopener">
+        <span class="card__label">📍 Διεύθυνση</span>
+        <span class="card__main">Πλατεία Υμηττού 1</span>
+        <span class="card__sub">172 37 · Αθήνα</span>
+        <span class="card__go">Άνοιξε στον χάρτη →</span>
+      </a>
+
+      <div class="card card--hours">
+        <span class="card__label">🕒 Ωράριο</span>
+        <span class="card__main">18:00 – 03:00</span>
+        <span class="card__sub">Καθημερινά</span>
+        <span class="card__go">Σε περιμένουμε</span>
+      </div>
+
+      <a class="card card--phone" href="tel:2110081313">
+        <span class="card__label">📞 Τηλέφωνο</span>
+        <span class="card__main">211 008 1313</span>
+        <span class="card__sub">Για events &amp; πληροφορίες</span>
+        <span class="card__go">Κάλεσε τώρα →</span>
+      </a>
+
+      <div class="card card--social">
+        <span class="card__label">✦ Social</span>
+        <div class="social">
+          <a href="https://www.instagram.com/madathlon_" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="http://www.tiktok.com/@madathlon_" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+          <a href="https://www.facebook.com/share/191Rpi8es5/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        </div>
+        <span class="card__go">@madathlon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer__logo">
+      <span class="mad">MAD ATH</span>
+      <span class="footer__streetbar">STREET BAR</span>
+    </div>
+    <p class="footer__tag">All aboard. Choose your ride.</p>
+    <p class="footer__meta">EST. 2025 · Πλατεία Υμηττού 1, Αθήνα · <a href="tel:2110081313">211 008 1313</a></p>
+    <p class="footer__meta">Ανοιχτά καθημερινά · 18:00 – 03:00</p>
+    <p class="footer__credit">© <span id="year"></span> MAD ATH Street Bar · No cap.</p>
+  </footer>
+
+  <!-- ====== LIGHTBOX ====== -->
+  <div class="lb" id="lightbox" aria-hidden="true" role="dialog" aria-label="Προβολή φωτογραφίας">
+    <button class="lb__close" id="lbClose" aria-label="Κλείσιμο">✕</button>
+    <button class="lb__nav lb__prev" id="lbPrev" aria-label="Προηγούμενη">‹</button>
+    <figure class="lb__stage">
+      <img id="lbImg" src="" alt="" />
+      <figcaption class="lb__count"><span id="lbNow">1</span> / <span id="lbTotal">15</span></figcaption>
+    </figure>
+    <button class="lb__nav lb__next" id="lbNext" aria-label="Επόμενη">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
